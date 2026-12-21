@@ -24,6 +24,6 @@
     "@capacitor/core": "^8.5.3",
     "@capacitor/ios": "^8.5.3",
     "@capacitor/share": "^8.0.3",
-    "capacitor-secure-storage-plugin": "^0.13.0"
+    "capacitor-secure-storage-plugin": "^0.15.0"
   }
 }
