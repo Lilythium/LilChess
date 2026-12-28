@@ -8,7 +8,7 @@
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "chessops": "^0.15.1",
+    "chessops": "^0.15.2",
     "zod": "^4.6.7"
   }
 }
